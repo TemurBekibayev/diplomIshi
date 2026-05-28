@@ -1,0 +1,61 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.buildlog/
+.history
+.svn/
+migrate.log
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# The symlink to the Flutter SDK directory (existed in older versions)
+.flutter-plugins-dependencies
+
+# Android Studio will pack this folder for us
+.gradle/
+/local.properties
+/.cxx/
+/captures/
+
+# Xcode related
+**/doc/api/
+.ios/flash/
+.ios/.build/
+.ios/.device/
+.ios/.simulator/
+.ios/.symlinks/
+.ios/Flutter/
+.ios/Pods/
+.ios/Flutter/flutter_assets/
+
+# Web related
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+/build/
+
+# Windows related
+bin/
+obj/
+*.suo
+*.user
+*.userosscache
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+
+# macOS related
+.macos/
+
+# Linux related
+.linux/
